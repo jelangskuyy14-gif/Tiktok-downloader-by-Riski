@@ -1,0 +1,27 @@
+{
+  "name": "tiktok-downloader-by-riski",
+  "version": "1.0.0",
+  "description": "Landing page TikTok downloader dengan backend Node.js + Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "tiktok",
+    "downloader",
+    "express",
+    "frontend"
+  ],
+  "author": "Riski",
+  "license": "MIT",
+  "dependencies": {
+    "compression": "^1.8.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0"
+  }
+}
